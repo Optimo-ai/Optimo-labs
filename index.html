@@ -833,6 +833,146 @@
     pointer-events: none;
     z-index: 1000;
   }
+
+  /* ══════════════════════════════════════
+     RESPONSIVE — TABLET (≤768px)
+  ══════════════════════════════════════ */
+  @media (max-width: 768px) {
+
+    /* Hide custom cursor on touch */
+    .cursor, .cursor-ring { display: none; }
+    html, body { cursor: auto; }
+
+    /* Nav moves to bottom center, horizontal */
+    .nav {
+      right: auto;
+      top: auto;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%);
+      flex-direction: row;
+      padding: 12px 20px;
+      gap: 12px;
+    }
+
+    .nav-dots { flex-direction: row; }
+
+    .nav-dot.active {
+      height: 5px;
+      width: 20px;
+    }
+
+    .slide-counter { writing-mode: horizontal-tb; }
+
+    /* Slide content padding */
+    #s0 .content,
+    #s1 .content,
+    #s2 .content,
+    #s3 .content,
+    #s4 .content,
+    #s5 .content,
+    #s6 .content,
+    #s7 .content,
+    #s8 .content,
+    #s9 .content {
+      padding: 80px 28px 100px;
+      overflow-y: auto;
+      max-height: 100vh;
+      align-items: flex-start;
+    }
+
+    .slide { align-items: flex-start; overflow-y: auto; }
+
+    /* Slide title smaller */
+    .slide-title { margin-bottom: 32px; font-size: clamp(28px, 6vw, 40px); }
+
+    /* Slide 0 */
+    .clock-icon { width: 52px; height: 52px; margin-bottom: 24px; }
+    .quote-text { font-size: clamp(15px, 3.5vw, 19px); margin-bottom: 32px; }
+
+    /* Slide 2 — Mercado: stack vertically */
+    .market-grid {
+      grid-template-columns: 1fr;
+      gap: 2px;
+    }
+    .market-card { padding: 28px 24px; }
+
+    /* Slide 3 — Solución: stack vertically */
+    .solution-grid {
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    /* Slide 5 — Ingresos: simplify grid */
+    .revenue-item {
+      grid-template-columns: 1fr auto;
+      grid-template-rows: auto auto;
+      gap: 8px 16px;
+      padding: 24px 0;
+    }
+    .revenue-desc {
+      grid-column: 1 / -1;
+      font-size: 13px;
+    }
+
+    /* Slide 6 — Tracción */
+    .traction-stats { grid-template-columns: 1fr; gap: 12px; margin-bottom: 24px; }
+    .traction-card { padding: 24px; }
+    .traction-number { font-size: 40px; }
+
+    /* Slide 7 — Equipo */
+    .team-grid { grid-template-columns: 1fr; gap: 16px; margin-top: 28px; }
+    .team-card { padding: 28px 24px; }
+
+    /* Slide 8 — Canales */
+    .channels-ods-grid { grid-template-columns: 1fr; gap: 32px; }
+  }
+
+  /* ══════════════════════════════════════
+     RESPONSIVE — MOBILE (≤480px)
+  ══════════════════════════════════════ */
+  @media (max-width: 480px) {
+
+    #s0 .content,
+    #s1 .content,
+    #s2 .content,
+    #s3 .content,
+    #s4 .content,
+    #s5 .content,
+    #s6 .content,
+    #s7 .content,
+    #s8 .content,
+    #s9 .content {
+      padding: 72px 20px 96px;
+    }
+
+    .brand-name { font-size: clamp(40px, 10vw, 64px); }
+    .brand-tagline { font-size: 11px; letter-spacing: 2px; }
+    .quote-text { font-size: 15px; }
+
+    .slide-title { font-size: clamp(24px, 7vw, 36px); margin-bottom: 24px; }
+
+    .market-number { font-size: clamp(28px, 8vw, 44px); }
+
+    .value-quote { font-size: clamp(22px, 6vw, 36px); }
+
+    .close-brand { font-size: clamp(32px, 10vw, 56px); }
+    .close-quote { font-size: 15px; margin-bottom: 36px; }
+
+    .revenue-item { padding: 20px 0; }
+    .revenue-name { font-size: 18px; }
+
+    .channel-item { font-size: 14px; }
+    .ods-num { font-size: 22px; }
+
+    /* Nav smaller */
+    .nav { padding: 10px 16px; gap: 10px; bottom: 16px; }
+    .nav-btn { width: 28px; height: 28px; }
+    .nav-dots { gap: 5px; }
+    .nav-dot { width: 4px; height: 4px; }
+    .nav-dot.active { width: 16px; }
+    .slide-counter { font-size: 10px; }
+  }
 </style>
 </head>
 <body>
